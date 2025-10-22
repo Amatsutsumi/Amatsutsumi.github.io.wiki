@@ -1,7 +1,7 @@
 <p>本维基用于写本站投稿发帖格式，旨在帮助投稿者快速上手。</p>
 <h2>投稿格式要求</h2>
 投稿格式需要用到markdown语法，具体可以参考<a href = "https://markdown.com.cn/basic-syntax/">菜鸟教程</a>，当然html也可以。不过需要遵循一定的格式。</br>
-首先是文章开头部分，投稿的格式是必须要有[Front Matter](https://solitude.js.org/cn/configuration/global/front-matter#front-matter)的，这样才能正常的显示出来，下面是一个基础模版示例：
+首先是文章开头部分，投稿的格式必须要有<a href = "https://solitude.js.org/cn/configuration/global/front-matter#front-matter">Front Matter</a>[Front Matter]，这样才能正常的显示出来，下面是一个基础模版示例：
 
 ```
 ---
@@ -26,4 +26,4 @@ date: 2025-10-22 12:46:43
 
 要注意的点，标点符号和空格问题。
 </ul>
-之后文章内容的书写，请参考 [markdown教程](https://markdown.com.cn/basic-syntax/links.html)，并不是很难。
+之后文章内容的书写，请参考<a href = "https://markdown.com.cn/basic-syntax/">菜鸟教程</a>，并不是很难。

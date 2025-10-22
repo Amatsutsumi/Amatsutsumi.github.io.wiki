@@ -26,4 +26,4 @@ date: 2025-10-22 12:46:43
 
 要注意的点，标点符号和空格问题。
 </ul>
-之后文章内容的书写，请参考[markdown教程](https://markdown.com.cn/basic-syntax/links.html)，并不是很难。
+之后文章内容的书写，请参考 [markdown教程](https://markdown.com.cn/basic-syntax/links.html)，并不是很难。
